@@ -1,0 +1,184 @@
+body {
+    background-color: #FDFAAF;
+    width: 100vw;
+    height: 100vh;
+    color: rgba(0, 0, 0, 0.81);
+    /* overflow: hidden; */
+}
+
+.login {
+    padding: 30px 0;
+}
+
+.login__title {
+    font-size: 64px;
+    text-align: center;
+    font-weight: 200;
+    font-style: italic;
+}
+
+.login__title--name {
+    font-weight: 800;
+}
+
+.login__menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login__menu--image img {
+    margin-right: -20px;
+    position: relative;
+}
+
+.login__form {
+    padding: 55px 35px;
+    background-color: white;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+}
+
+.authform__title {
+    color: #999A1C;
+    font-size: 48px;
+    font-weight: 300;
+}
+
+.authform__input--name {
+    margin-top: 18px;
+    display: block;
+    font-size: 24px;
+    font-weight: 300;
+}
+
+.authform__input {
+    border-radius: 4px;
+    width: 385px;
+    padding: 10px 18px;
+    font-size: 18px;
+    border: rgba(0, 0, 0, 0.3) 1px solid;
+}
+
+.authform__input--incorrect {
+    border: red 1px solid;
+}
+
+.authform__input::placeholder {
+    font-weight: 200;
+}
+
+.authform__submit {
+    font-size: 18px;
+    font-weight: 700;
+    font-style: italic;
+    padding: 10px 45px;
+    color: #999A1C;
+    border-radius: 4px;
+    border: rgba(0, 0, 0, 0.2) 1px solid;
+    display: block;
+    background-color: transparent;
+    margin-top: 53px;
+    cursor: pointer;
+    align-self: flex-end;
+}
+
+.authform__actions > .authform__submit {
+    margin-top: 0;
+}
+
+.authform__submit--disabled {
+    color: #9a9a1c6f;
+    background-color: rgba(214, 214, 214, 0.5);
+}
+
+.authform__submit:hover {
+    opacity: 0.7;
+}
+
+.authform__actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 18px;
+    font-weight: 200;
+    padding-top: 44px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.authform__signup {
+    color: #999A1C;
+    font-style: italic;
+    font-weight: 500;
+}
+
+.authform__signin {
+    color: #999A1C;
+    font-style: italic;
+    font-weight: 500;
+    text-decoration: underline;
+}
+
+.authform__error {
+    padding-top: 4px;
+    color: red;
+}
+
+.authform__desc {
+    padding-top: 24px;
+    max-width: 387px;
+    font-size: 24px;
+    font-weight: 200;
+    color: black;
+}
+
+@media (max-width: 1280px) {
+    .authform__input {
+        width: max-content;
+    }
+    /* .authform__actions {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    } */
+}
+
+@media (max-width: 1024px) {
+    .login__menu {
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+    .login__form {
+        width: 500px;
+        margin-bottom: 50px;
+    }
+    .authform__title {
+        text-align: center;
+    }
+    .authform__input {
+        width: 95%;
+    }
+    .authform__actions {
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 0;
+    }
+    .authform__desc {
+        max-width: 500px;
+    }
+}
+
+@media (max-width: 768px) {
+    .login__menu--image img {
+        width: 400px;
+    }
+    .login__form {
+        width: 400px;
+    }
+    .authform__desc {
+        max-width: 380px;
+    }
+}
